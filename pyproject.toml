@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colorchan-lab"
+version = "0.1.0"
+description = "Exact laboratory for coloring-channel capacity, pairs graphs and sunflowers (arXiv:2612.29650)"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ly Ly" }]
+
+[tool.setuptools]
+packages = ["colorchan_lab"]
